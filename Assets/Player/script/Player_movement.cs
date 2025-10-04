@@ -6,8 +6,8 @@ public class Player_movement : MonoBehaviour
 {
 	[Header("移動")]
 	[SerializeField] private float moveSpeed = 8f;
-	[SerializeField] private float acceleration = 20f;
-	[SerializeField] private float deceleration = 25f;
+	[SerializeField] private float acceleration = 80f;
+	[SerializeField] private float deceleration = 10f;
 	
 	[Header("跳躍")]
 	[SerializeField] private float jumpHeight = 4f;

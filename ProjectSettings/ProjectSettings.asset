@@ -4,7 +4,7 @@
 PlayerSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 26
-  productGUID: 7779a9d9213e2514ea7bbf86a38c9433
+  productGUID: cd8dd5da625fa354cad1e379884a2cdb
   AndroidProfiler: 0
   AndroidFilterTouchesWhenObscured: 0
   AndroidEnableSustainedPerformanceMode: 0
@@ -650,7 +650,6 @@ PlayerSettings:
   metroTileBackgroundColor: {r: 0.13333334, g: 0.17254902, b: 0.21568628, a: 0}
   metroSplashScreenBackgroundColor: {r: 0.12941177, g: 0.17254902, b: 0.21568628, a: 1}
   metroSplashScreenUseBackgroundColor: 0
-  syncCapabilities: 0
   platformCapabilities: {}
   metroTargetDeviceFamilies: {}
   metroFTAName: 
@@ -705,10 +704,10 @@ PlayerSettings:
   apiCompatibilityLevel: 6
   activeInputHandler: 0
   windowsGamepadBackendHint: 0
-  cloudProjectId: e287468d-2879-4cf0-a470-01beb596d3a3
+  cloudProjectId: 7c378548-b5cb-4f36-95df-b592dc68384a
   framebufferDepthMemorylessMode: 0
   qualitySettingsNames: []
-  projectName: officeApocalypse
+  projectName: officeApocalypse 2025-10-02_21-46-05
   organizationId: unity_1800haruurara
   cloudEnabled: 0
   legacyClampBlendShapeWeights: 0
